@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#10161a">
+ <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23d1fa75'/%3E%3Ctext x='7' y='29' font-size='25' font-family='Arial' font-weight='bold' fill='%2310171a'%3ERR%3C/text%3E%3C/svg%3E">
+ <title>RAGE ROOM 3D</title>
+ <link rel="stylesheet" href="./style.css">
+ <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+ <canvas id="world" aria-label="Sala de treino 3D"></canvas>
+ <div id="vignette"></div>
+ <div id="menu" class="menu">
+  <div class="menu-shade"></div>
+  <div class="menu-content">
+   <div class="eyebrow"><i class="pulse"></i> SIMULADOR DE DESCOMPRESSÃO</div>
+   <h1>RAGE<br>ROOM <span>3D</span></h1>
+   <div class="accent-line"></div>
+   <p class="intro">Entre na sala. Escolha seu alvo virtual. Descarregue a energia em uma sessão de treino livre.</p>
+   <div class="menu-actions">
+    <button id="play" class="primary"><span>JOGAR</span><b>→</b></button>
+    <button id="customPlayer"><span>PERSONALIZAR PERSONAGEM</span><b>↗</b></button>
+    <button id="selectTarget"><span>ESCOLHER ALVO</span><b>↗</b></button>
+    <button id="settings"><span>CONFIGURAÇÕES</span><b>↗</b></button>
+   </div>
+   <div class="menu-foot"><span>ALVO ATUAL</span><strong id="currentTarget">—</strong><button id="credits" class="credit-link">Créditos</button></div>
+  </div>
+  <div class="scene-tag"><i></i> SALA INDUSTRIAL <span> / </span> 01</div>
+ </div>
+ <div id="hud" class="hud hidden">
+  <div class="hud-top">
+   <div class="hud-brand"><i class="pulse"></i> RAGE ROOM <em>3D</em></div>
+   <div class="hud-stats">
+    <div><small>GOLPES</small><strong id="hits">0</strong></div>
+    <div><small>SEQUÊNCIA</small><strong id="combo">0</strong></div>
+    <div><small>RECORDE</small><strong id="record">0</strong></div>
+   </div>
+   <button id="pause" class="square" title="Pausar">Ⅱ</button>
+  </div>
+  <div id="crosshair"><i></i></div>
+  <div id="feedback"></div>
+  <div class="hud-bottom">
+   <div class="intensity"><small>INTENSIDADE <b id="chargeValue">0%</b></small><div><i id="chargeBar"></i></div></div>
+   <div class="controls-hint">W A S D <span>mover</span> · MOUSE <span>olhar</span> · Q / E <span>golpes</span> · F <span>duplo</span> · ESC <span>pausar</span></div>
+   <button id="restart" class="square" title="Reiniciar sessão">↻</button>
+  </div>
+  <div class="touch-controls"><div id="pad"><button data-move="w">▲</button><div><button data-move="a">◀</button><button data-move="s">▼</button><button data-move="d">▶</button></div></div><div><button id="touchAlt">DIREITO</button><button id="touchHit">ESQUERDO</button></div></div>
+ </div>
+ <dialog id="panel">
+  <div class="panel-head"><div><div class="eyebrow">RAGE ROOM / CONTROLE</div><h2 id="panelTitle">Configurações</h2></div><button id="closePanel" class="square" aria-label="Fechar">×</button></div>
+  <div id="panelBody"></div>
+ </dialog>
+ <div id="toast" role="status"></div>
+ <div id="error" class="hidden"><h2>Não foi possível iniciar o WebGL</h2><p>Abra o jogo em um navegador atualizado com aceleração gráfica disponível.</p><pre id="errorDetail"></pre></div>
+ <script type="module" src="./src/main.js"></script>
+</body>
+</html>
