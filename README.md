@@ -1,5 +1,9 @@
 # RAGE ROOM 3D
 
+**[▶ Jogar agora — Rage Room 3D](https://igones777.github.io/rage-room-3d/)**
+
+Acesse o jogo online pelo navegador, sem instalar o projeto. WebGL e aceleração gráfica são recomendados.
+
 ## Visão geral do projeto — Igones
 
 Simulador de descompressão em primeira pessoa com Three.js e WebGL, controles de movimento, câmera e golpes interativos.
