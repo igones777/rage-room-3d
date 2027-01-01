@@ -1,5 +1,10 @@
 # RAGE ROOM 3D
 
+## Visão geral do projeto — Igones
+
+Simulador de descompressão em primeira pessoa com Three.js e WebGL, controles de movimento, câmera e golpes interativos.
+
+
 Simulador de descompressão em primeira pessoa, feito com Three.js e WebGL. O projeto é estático e inclui o Three.js localmente. Não há API, conta, CDN ou backend.
 
 ## Jogar
